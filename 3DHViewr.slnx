@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="3DHViewr.App/3DHViewr.App.csproj" />
+  <Project Path="3DHViewr.Core/3DHViewr.Core.csproj" />
+  <Project Path="3DHViewr.Tests/3DHViewr.Tests.csproj" />
+</Solution>
